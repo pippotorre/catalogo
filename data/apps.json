@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-11-15",
+  "aggiornato": "2026-11-22",
   "apps": [
     {
       "id": "buonapp",
@@ -285,6 +285,55 @@
         "account": {
           "valore": "facoltativo",
           "testo": "Facoltativo, senza password: si accede con un codice inviato per email."
+        },
+        "notifiche": {
+          "valore": "no",
+          "testo": "Nessuna notifica."
+        }
+      }
+    },
+    {
+      "id": "leggilo",
+      "titolo": "Leggilo",
+      "descrizione": "Leggi e ascolta i tuoi ebook EPUB e PDF: la voce del telefono legge per te, frase per frase.",
+      "url": "https://leggilo.entratadisicurezza.com/",
+      "icona": "img/app/leggilo.png",
+      "colore": "#4F6D8A",
+      "categoria": "Lettura",
+      "tecnologie": [
+        "JavaScript",
+        "Vite",
+        "foliate-js",
+        "pdf.js",
+        "Web Speech API",
+        "IndexedDB",
+        "Kavita (facoltativo)",
+        "PWA"
+      ],
+      "hosting": "GitHub Pages",
+      "piattaforme": [
+        "Web",
+        "Android",
+        "iPhone"
+      ],
+      "playStore": null,
+      "note": "Libreria per autore, «Continua a leggere», testo e tema regolabili. Su Android i libri si aprono con Condividi → Leggilo. Collegando un server Kavita si aggiungono i suoi libri.",
+      "caratteristiche": {
+        "dati": {
+          "valore": "no",
+          "testo": "Non raccoglie dati personali: libri, posizione di lettura e impostazioni restano sul telefono. Se colleghi Kavita, parla solo con quel server."
+        },
+        "offline": {
+          "valore": "si",
+          "testo": "I libri sono salvati sul telefono e si leggono e ascoltano senza connessione."
+        },
+        "posizione": {
+          "valore": "no",
+          "testo": "Non usa la posizione."
+        },
+        "account": {
+          "valore": "facoltativo",
+          "testo": "Nessun account per i libri del telefono; serve solo l'utente Kavita se colleghi un server Kavita."
         },
         "notifiche": {
           "valore": "no",
